@@ -1,2 +1,7 @@
 **/node_modules
 **/dist
+
+# Local Google Cloud files and temporary GitHub Actions credentials
+devOps/daftar-front-sa.json
+devOps/google-sa-creation.sh
+gha-creds-*.json
